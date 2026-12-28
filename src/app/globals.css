@@ -2,25 +2,29 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1f2937;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Brand palette aligned with the Imobiliária Santos visual identity */
+  --color-brand-blue: #0077c8;
+  --color-brand-blue-dark: #005a99;
+  --color-brand-blue-soft: #ebf5fc;
+  --color-brand-charcoal: #18202b;
+  --color-brand-ink: #1f2937;
+  --color-brand-muted: #526071;
+  --color-brand-border: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8fafc;
+
+  --font-sans: var(--font-plus-jakarta-sans);
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
 }
