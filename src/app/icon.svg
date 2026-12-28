@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+  <!-- Outer charcoal roof, chimney, and right pillar -->
+  <path
+    d="M21 25.5L34.5 14L43 21.2V16.5H48V25.5L53 29.8V35.2L48 31V50H42.5V26.2L34.5 19.4L24.2 28.2L21 25.5Z"
+    fill="#1F2937"
+  />
+  <!-- Inner institutional blue roof and left pillar -->
+  <path
+    d="M11 33.2L31.5 17.5L40 24.5V30.3L31.5 23.4L16.5 35V50H11V33.2Z"
+    fill="#0077C8"
+  />
+  <!-- 2x2 alternating architectural window grid -->
+  <rect x="24.5" y="34.5" width="5.5" height="5.5" rx="0.8" fill="#0077C8" />
+  <rect x="31.5" y="34.5" width="5.5" height="5.5" rx="0.8" fill="#1F2937" />
+  <rect x="24.5" y="41.5" width="5.5" height="5.5" rx="0.8" fill="#1F2937" />
+  <rect x="31.5" y="41.5" width="5.5" height="5.5" rx="0.8" fill="#0077C8" />
+</svg>

@@ -1,36 +1,130 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Imobiliária Santos
 
-## Getting Started
+Landing page institucional responsiva (mobile-first) desenvolvida para a **Imobiliária Santos** — um projeto demonstrativo fictício ambientado em **Salvador - BA**, construído com foco em performance, acessibilidade, arquitetura limpa e dados centralizados.
 
-First, run the development server:
+<p align="left">
+  <img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/Vercel-Production-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Deploy em Produção
+
+Acesse o site publicado na Vercel:
+
+**[https://imobiliaria-santos-ebon.vercel.app](https://imobiliaria-santos-ebon.vercel.app)**
+
+---
+
+## Preview / Screenshots
+
+<table>
+  <tr>
+    <th align="center" width="72%">Desktop (1440 × 900)</th>
+    <th align="center" width="28%">Mobile (390 × 844)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="./docs/desktop.png" alt="Preview Desktop da Imobiliária Santos" width="100%" />
+    </td>
+    <td align="center" valign="top">
+      <img src="./docs/mobile.png" alt="Preview Mobile da Imobiliária Santos" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Principais Funcionalidades e Seções
+
+- **TopBar institucional:** horário de atendimento, link telefônico direto (`tel:`) e registro CRECI vindos de uma configuração centralizada.
+- **Header fixo e responsivo:** logotipo otimizado com `next/image`, navegação suave por âncoras (`Sobre`, `Serviços`, `Corretores`, `Fale conosco`), CTA de atendimento via WhatsApp e menu hambúrguer acessível para dispositivos móveis.
+- **Hero + Banner:** chamada principal com hierarquia tipográfica em `Plus Jakarta Sans`, CTAs para navegação interna e captação de imóveis via WhatsApp e vitrine fotográfica otimizada.
+- **Sobre (`#about`):** apresentação institucional com layout em duas colunas e destaques visuais na identidade azul da marca.
+- **Serviços (`#services`):** faixa em largura total no azul institucional listando os serviços (*Venda*, *Aluguel*, *Financiamento* e *Parcerias*) de forma dinâmica.
+- **Corretores (`#brokers`):** seção dedicada à equipe credenciada com botão direto para atendimento no WhatsApp.
+- **Contato (`#contact`):** mapa interativo incorporado do Google Maps (Caminho das Árvores / Pituba, Salvador - BA) e 3 cards de escritórios com links de telefone, e-mail e WhatsApp pré-preenchido.
+- **Footer e Botão Flutuante:** rodapé completo com links institucionais, redes sociais, retorno ao topo, aviso de demonstração e botão flutuante discreto do WhatsApp (`WhatsAppFloat`).
+- **SEO e Identidade:** favicon vetorial próprio (`src/app/icon.svg`), metadados completos de SEO, Open Graph e Twitter Card em `src/app/layout.tsx`.
+
+---
+
+## Estrutura do Projeto
+
+```text
+├── docs/
+│   ├── desktop.png
+│   └── mobile.png
+├── public/
+│   └── images/
+│       ├── banner.png
+│       ├── corretores.png
+│       ├── imovel-assinatura.png
+│       └── logo.png
+└── src/
+    ├── app/
+    │   ├── globals.css
+    │   ├── icon.svg
+    │   ├── layout.tsx
+    │   └── page.tsx
+    ├── components/
+    │   ├── About.tsx
+    │   ├── Banner.tsx
+    │   ├── Brokers.tsx
+    │   ├── Contact.tsx
+    │   ├── Footer.tsx
+    │   ├── Header.tsx
+    │   ├── Hero.tsx
+    │   ├── Services.tsx
+    │   ├── TopBar.tsx
+    │   └── WhatsAppFloat.tsx
+    ├── data/
+    │   └── site-config.ts
+    ├── lib/
+    │   └── whatsapp.ts
+    └── types/
+        └── index.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Como Rodar Localmente
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Pré-requisitos: **Node.js 20+** e **npm**.
 
-## Learn More
+```bash
+# 1. Clone o repositório
+git clone https://github.com/fau-33/imobiliaria-santos.git
 
-To learn more about Next.js, take a look at the following resources:
+# 2. Acesse a pasta do projeto
+cd imobiliaria-santos
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# 3. Instale as dependências
+npm install
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# 4. Inicie o servidor de desenvolvimento
+npm run dev
+```
 
-## Deploy on Vercel
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Scripts úteis
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint     # Executa a validação com ESLint
+npm run build    # Gera o build de produção otimizado
+npm run start    # Inicia o servidor com o build de produção
+```
+
+---
+
+> **Aviso de demonstração:** este é um projeto fictício desenvolvido para fins de portfólio. Endereços, telefones, e-mails, redes sociais e CRECI são ilustrativos.
+
+## Autor
+
+Desenvolvido por **Flávio Leandro do Nascimento Félix**.
+
+- **Portfólio:** [https://portfolio-flavio-phi.vercel.app](https://portfolio-flavio-phi.vercel.app)
+- **GitHub:** [https://github.com/fau-33](https://github.com/fau-33)
